@@ -1,0 +1,2 @@
+admin,admin,Admin
+motseoa,motseoa.1,Waiter
